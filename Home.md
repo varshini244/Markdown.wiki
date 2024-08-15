@@ -1,7 +1,5 @@
 # Welcome to the Markdown wiki!
 
-- [sample](#-varshini)
-
 # Table of Contents
 - [0 Overview](#0-overview)
 - [1 Problem Statement](#1-problem-statement)
@@ -21,6 +19,3 @@
 ## 0-Overview
 
 This is an overview of our project
-
-# -varshini
-hello
